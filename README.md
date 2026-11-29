@@ -4,6 +4,7 @@ Three tiny time-related command-line programmes.
 
 ## Usage
 
+All three programmes support `-h`/`--help` to print a help message and exit.
 
 To print the current date and time:
 ```
