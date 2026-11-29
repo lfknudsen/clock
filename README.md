@@ -7,8 +7,10 @@ Three tiny time-related command-line programmes.
 
 To print the current date and time:
 ```
-clock
+clock [-r]
 ```
+
+If `-r`, continuously refresh the clock output.
 
 To start a timer:
 ```
