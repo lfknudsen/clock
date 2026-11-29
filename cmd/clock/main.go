@@ -12,7 +12,7 @@ var help = flag.Bool("h", false, "Print this help message and exit.")
 var repeat = flag.Bool("r", false, "Should the clock be continuously updated?")
 
 func printHelp() {
-	fmt.Println("Usage: clock [OPTIONS]\n")
+	fmt.Println("Usage: clock [OPTIONS]\n\nOptions:")
 	flag.PrintDefaults()
 }
 
