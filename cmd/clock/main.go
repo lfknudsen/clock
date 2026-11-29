@@ -29,8 +29,10 @@ func main() {
 	}
 
 	if *repeat == true {
+		rateLimit := time.Second / 20
 		for {
 			printTime()
+			time.Sleep(rateLimit)
 		}
 	} else {
 		printTime()
